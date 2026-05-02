@@ -1,0 +1,74 @@
+[
+    {
+      "id": "c01",
+      "nameZh": "金汤力",
+      "nameEn": "Gin Tonic",
+      "materials": ["冰块", "金酒", "汤力水", "柠檬片", "搅拌棒", "伏特加", "樱桃", "干姜水"], 
+      "correctSequence": ["冰块", "金酒", "汤力水", "柠檬片", "搅拌棒"],
+      "feedback": { "success": "PASS", "fail": "FAIL" }
+    },
+    {
+      "id": "c02",
+      "nameZh": "汤姆卡林",
+      "nameEn": "Tom Collins",
+      "materials": ["调酒壶", "冰块", "金酒", "柠檬汁", "砂糖", "摇匀动作", "滤冰器", "苏打水", "柠檬片", "搅拌棒", "可乐"],
+      "correctSequence": ["调酒壶", "冰块", "金酒", "柠檬汁", "砂糖", "摇匀动作", "滤冰器", "冰块", "长饮杯", "苏打水", "柠檬片", "搅拌棒"],
+      "feedback": { "success": "PASS", "fail": "FAIL" }
+    },
+    {
+      "id": "c03",
+      "nameZh": "自由古巴",
+      "nameEn": "Cuba Libra",
+      "materials": ["冰块", "朗姆酒", "可乐", "柠檬片", "搅拌棒", "苏打水", "橙汁"],
+      "correctSequence": ["冰块", "朗姆酒", "可乐", "柠檬片", "搅拌棒"],
+      "feedback": { "success": "PASS", "fail": "FAIL" }
+    },
+    {
+      "id": "c04",
+      "nameZh": "螺丝钻",
+      "nameEn": "Screwdriver",
+      "materials": ["冰块", "伏特加", "橙汁", "柠檬片", "搅拌棒", "金酒", "咖啡酒"],
+      "correctSequence": ["冰块", "伏特加", "橙汁", "柠檬片", "搅拌棒"],
+      "feedback": { "success": "PASS", "fail": "FAIL" }
+    },
+    {
+      "id": "c05",
+      "nameZh": "绝对干姜",
+      "nameEn": "Absolute Ginger Ale",
+      "materials": ["冰块", "伏特加", "干姜水", "柠檬角", "搅拌棒", "汤力水", "苏打水"],
+      "correctSequence": ["冰块", "伏特加", "干姜水", "柠檬角", "搅拌棒"],
+      "feedback": { "success": "PASS", "fail": "FAIL" }
+    },
+    {
+      "id": "c06",
+      "nameZh": "绝对汤力",
+      "nameEn": "Absolute Tonic",
+      "materials": ["冰块", "伏特加", "汤力水", "柠檬角", "搅拌棒", "干姜水", "柠檬片"],
+      "correctSequence": ["冰块", "伏特加", "汤力水", "柠檬角", "搅拌棒"],
+      "feedback": { "success": "PASS", "fail": "FAIL" }
+    },
+    {
+      "id": "c07",
+      "nameZh": "黑俄罗斯",
+      "nameEn": "Black Russian",
+      "materials": ["冰块", "伏特加", "咖啡酒", "樱桃", "牛奶", "搅拌棒"],
+      "correctSequence": ["冰块", "伏特加", "咖啡酒", "樱桃"],
+      "feedback": { "success": "PASS", "fail": "FAIL" }
+    },
+    {
+      "id": "c08",
+      "nameZh": "白俄罗斯",
+      "nameEn": "White Russian",
+      "materials": ["冰块", "伏特加", "咖啡酒", "牛奶", "樱桃", "橙汁", "柠檬角"],
+      "correctSequence": ["冰块", "伏特加", "咖啡酒", "牛奶", "樱桃"],
+      "feedback": { "success": "PASS", "fail": "FAIL" }
+    },
+    {
+      "id": "c09",
+      "nameZh": "含羞草",
+      "nameEn": "Mimosa",
+      "materials": ["香槟", "橙汁", "冰块", "柠檬片", "樱桃"],
+      "correctSequence": ["香槟", "橙汁"],
+      "feedback": { "success": "PASS", "fail": "FAIL" }
+    }
+  ]
